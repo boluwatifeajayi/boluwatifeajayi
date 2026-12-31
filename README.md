@@ -18,7 +18,8 @@ Software engineer with **6+ years** building and operating production systems en
 
 - LLM systems in production: retrieval, evaluation, agent workflows
 - Distributed systems: Kubernetes, event-driven architecture, observability
-- Open source: merged contributions to AWS CDK's RDS module
+- Open source: merged fixes in [p5.js Web Editor](https://github.com/processing/p5.js-web-editor/pull/4370), [unplugin](https://github.com/unjs/unplugin/pull/623), [CDK Terrain](https://github.com/open-constructs/cdk-terrain/pull/513) and [keycloak-config-cli](https://github.com/adorsys/keycloak-config-cli/pull/1695)
+- Building [Wevna](https://github.com/wevna/wevna), a local runtime dashboard for Node.js and Python backends
 
 ---
 
